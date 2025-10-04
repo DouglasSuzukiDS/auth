@@ -1,6 +1,6 @@
 # 🔐 Auth Backend
 
-Uma API simples de autenticação e gerenciamento de usuários construída com Express, Prisma e PostgreSQL.
+Uma API simples de autenticação e gerenciamento de usuários construída com Express, Prisma e PostgreSQL. Conta com Middleware de autenticação, validando o JWT nas requisições.
 
 ---
 
@@ -9,7 +9,7 @@ Uma API simples de autenticação e gerenciamento de usuários construída com E
 - **Linguagens**: TypeScript (executado com `tsx` em modo watch)
 - **Framework**: Express
 - **ORM**: Prisma (PostgreSQL)
-- **Autenticação**: tokens (campo `token` na tabela `User`) e bcrypt para hash de senhas
+- **Autenticação**: Token JWT e bcrypt para hash de senhas
 - **Validação**: Zod
 
 ---
